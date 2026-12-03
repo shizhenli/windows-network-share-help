@@ -33,10 +33,8 @@ Enter the password when prompted. A message that the command completed successfu
 
 If removing the stored credential does not help, you can re-add it in Credential Manager with the same details so your previous setup is restored. This does not change share permissions.
 
-If the rejection persists after these checks, the issue is likely account or permission configuration on the sharing PC. For a controlled next step,
+If the rejection persists after these checks, the issue is likely account or permission configuration on the sharing PC. For a controlled next step, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).
 
 A **windows share keeps asking for credentials** most often because a stale saved entry overrides the correct password; clearing it is the fastest test.

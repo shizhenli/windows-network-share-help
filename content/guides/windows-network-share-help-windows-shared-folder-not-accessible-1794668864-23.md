@@ -29,8 +29,6 @@ On the client PC, press Win+R and enter `\\HOST-PC\ShareName` using the exact na
 
 ## Verification and rollback
 
-Reopen File Explorer on the client and confirm the folder appears under Network. If you changed the share name or network profile during testing, revert those changes and retest the original UNC path. If the share still does not appear,
+Reopen File Explorer on the client and confirm the folder appears under Network. If you changed the share name or network profile during testing, revert those changes and retest the original UNC path. If the share still does not appear, [ask for help](/#consult) with the exact error text and the output of `net share`.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the output of `net share`.

@@ -33,8 +33,6 @@ From the other PC, run `net view \\HOST-PC` in Command Prompt. You should see th
 
 ## Rollback Note
 
-If changes don't help, revert any permission changes to avoid locking yourself out. For persistent issues,
+If changes don't help, revert any permission changes to avoid locking yourself out. For persistent issues, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

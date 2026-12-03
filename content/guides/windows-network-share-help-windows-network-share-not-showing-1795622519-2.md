@@ -27,8 +27,6 @@ From the other PC, open Command Prompt and run net view \\SharingPCName. If the 
 
 ## Rollback and Recovery
 
-If you changed the network profile or firewall rules and the share still fails, revert those settings to their previous state. Document any permission changes so you can restore them if needed. For persistent UNC errors,
+If you changed the network profile or firewall rules and the share still fails, revert those settings to their previous state. Document any permission changes so you can restore them if needed. For persistent UNC errors, [ask for help](/#consult) with the exact error code.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error code.

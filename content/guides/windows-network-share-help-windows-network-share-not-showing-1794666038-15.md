@@ -31,8 +31,6 @@ On the other PC, press Win+R and type `\\SharingPCName\ShareName` (replace with 
 
 On the sharing PC, ensure File and Printer Sharing is allowed through Windows Firewall. Also confirm the Function Discovery Provider Host and Function Discovery Resource Publication services are running. If you changed firewall settings, you can roll back by restoring the previous rules.
 
-If the share remains invisible,
+If the share remains invisible, [ask for help](/#consult) for a controlled diagnosis. This **windows network share not showing** issue often stems from discovery settings or firewall blocks.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) for a controlled diagnosis. This **windows network share not showing** issue often stems from discovery settings or firewall blocks.

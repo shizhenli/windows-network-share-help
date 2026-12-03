@@ -41,8 +41,6 @@ Return to the other PC and open File Explorer > Network. The host PC should appe
 
 ## Rollback note
 
-If changes make things worse, set the network profile back to its previous state and re-enable any discovery settings you turned off. If the share still will not appear,
+If changes make things worse, set the network profile back to its previous state and re-enable any discovery settings you turned off. If the share still will not appear, [ask for help](/#consult) with the exact error text and the output of `net share`.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the output of `net share`.

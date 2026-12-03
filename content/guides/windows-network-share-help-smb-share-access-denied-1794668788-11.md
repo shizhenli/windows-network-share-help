@@ -31,8 +31,6 @@ Enter the password when prompted. A success message means the share path and acc
 ## Rollback note
 If a change breaks access, re-add the removed credential entry or restore the previous share permission, then reconnect.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error text and both computer names.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and both computer names.

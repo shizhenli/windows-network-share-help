@@ -40,10 +40,8 @@ After any change, repeat the same net use command from the client. Success means
 
 ## Rollback note
 
-If a policy or permission change makes things worse, revert it immediately and re-run the test to return to the previous state. For a guided diagnosis of this exact rejection,
+If a policy or permission change makes things worse, revert it immediately and re-run the test to return to the previous state. For a guided diagnosis of this exact rejection, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).
 
 This **Windows Share Not Showing or Asking for Credentials: Test SMB Directly** check separates credential rejection from naming faults before you change server settings.

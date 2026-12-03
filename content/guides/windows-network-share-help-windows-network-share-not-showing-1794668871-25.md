@@ -33,8 +33,6 @@ From the second PC, run `net view \\HOSTNAME` in Command Prompt. If the share na
 ## Rollback note
 If you changed firewall rules or network profiles during testing, record the original settings first. To recover, set the profile back to its previous state and re-enable any disabled discovery services before retesting.
 
-If the share still does not appear after these checks,
+If the share still does not appear after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ Enter the password when asked. If it connects, the share and account are fine an
 
 If clearing the credential does not help, recreate it in Credential Manager with the exact user name and password, then retest. This restores the previous stored state so you can compare results.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error text and the net use output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the net use output.

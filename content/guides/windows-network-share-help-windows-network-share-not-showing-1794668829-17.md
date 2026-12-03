@@ -49,8 +49,6 @@ A successful mapping confirms the share works and only discovery is broken. This
 
 If you changed firewall or discovery settings and the share still fails, revert those changes before continuing, then retest with the direct UNC path to avoid stacking fixes.
 
-If the direct path also fails,
+If the direct path also fails, [ask for help](/#consult) with the exact error code from `net view`.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error code from `net view`.

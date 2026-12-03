@@ -37,8 +37,6 @@ If clearing credentials or changing the account breaks another working share, re
 
 ## Verify the fix
 
-Open the share from the other PC without being prompted, or confirm the net use command reports success. If rejection continues after these checks,
+Open the share from the other PC without being prompted, or confirm the net use command reports success. If rejection continues after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

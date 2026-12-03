@@ -33,8 +33,6 @@ Sign out and sign back in, then run `net use` again. The drive should show as Av
 
 ## Rollback note
 
-If a change makes things worse, delete the mapping with `net use Z: /delete`, restore any credential you removed, and reconnect manually. Keep a note of the working command before experimenting. If the drive still vanishes after these checks,
+If a change makes things worse, delete the mapping with `net use Z: /delete`, restore any credential you removed, and reconnect manually. Keep a note of the working command before experimenting. If the drive still vanishes after these checks, [ask for help](/#consult) with the exact `net use` output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact `net use` output.

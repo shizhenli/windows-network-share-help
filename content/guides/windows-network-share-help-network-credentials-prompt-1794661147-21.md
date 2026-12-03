@@ -31,8 +31,6 @@ From the client PC, open Command Prompt and run: net use \\REMOTEPC\Share /user:
 
 If clearing credentials breaks another working share, recreate that entry in Credential Manager with the same user name and address you recorded before deleting it.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error text and the account format you used.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the account format you used.

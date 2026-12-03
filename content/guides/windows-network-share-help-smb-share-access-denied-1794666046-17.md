@@ -43,8 +43,6 @@ Run the direct net use command again. A successful connection with no prompt con
 
 ## Rollback note
 
-If changes make things worse, remove any credential entries you added and restore the original share permissions before continuing. For a guided review,
+If changes make things worse, remove any credential entries you added and restore the original share permissions before continuing. For a guided review, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

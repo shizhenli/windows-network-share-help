@@ -35,8 +35,6 @@ After remapping, sign out and sign back in, then restart once. Run `net use` aga
 
 If the drive still drops, run `net use Z: /delete` and remap without the persistent flag to isolate whether the saved mapping itself is corrupt. Keep a note of the original path so you can restore it.
 
-If these steps do not hold the mapping,
+If these steps do not hold the mapping, [ask for help](/#consult) with the exact `net use` output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact `net use` output.

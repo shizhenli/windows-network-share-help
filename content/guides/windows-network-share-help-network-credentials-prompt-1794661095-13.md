@@ -31,8 +31,6 @@ Enter the password when asked. If it reports success, open the share in File Exp
 ## Rollback note
 Before changing permissions, record the existing entries so you can restore them. If access worsens, re-add the original groups exactly as recorded.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with the exact error number.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error number.

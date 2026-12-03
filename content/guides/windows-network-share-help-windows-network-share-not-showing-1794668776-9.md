@@ -30,8 +30,6 @@ On the second PC, run `ping HOSTNAME` and `ping IPAddress`. If the IP responds b
 ## Rollback note
 If you changed the network profile or discovery settings and the share becomes visible but other trusted connections break, set the profile back to its previous state and test again.
 
-If these checks do not restore visibility,
+If these checks do not restore visibility, [ask for help](/#consult) with the exact error code and the results of each test.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error code and the results of each test.

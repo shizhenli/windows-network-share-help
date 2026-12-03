@@ -35,8 +35,6 @@ Enter the password when prompted. If it connects, the GUI prompt was using a cac
 
 Before changing permissions, note the current share and NTFS settings so you can restore them. If a change makes things worse, reapply the original entries. Disconnect test mappings with net use \\SERVER\Share /delete.
 
-If the account is still rejected after these checks, the cause may be a policy or SMB configuration issue. For a guided diagnosis of why **windows share keeps asking for credentials**,
+If the account is still rejected after these checks, the cause may be a policy or SMB configuration issue. For a guided diagnosis of why **windows share keeps asking for credentials**, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

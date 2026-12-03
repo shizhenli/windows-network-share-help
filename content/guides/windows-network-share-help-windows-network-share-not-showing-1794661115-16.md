@@ -35,8 +35,6 @@ After any change, repeat the Win+R UNC test. Success means the folder opens and 
 
 If a change makes things worse, reverse it: re-enable the previous sharing setting, restore the original permission entries, or turn the firewall rule back on. Keep a note of what you changed so you can undo it cleanly.
 
-If the share is still a **windows network share not showing** after these checks,
+If the share is still a **windows network share not showing** after these checks, [ask for help](/#consult) with the exact error message and the results of each test.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error message and the results of each test.

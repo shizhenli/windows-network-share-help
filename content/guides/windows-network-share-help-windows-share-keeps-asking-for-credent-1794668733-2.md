@@ -27,8 +27,6 @@ Open Command Prompt and run net use \\HOSTNAME\ShareName /user:HOSTNAME\Username
 ## Rollback note
 Before removing credentials, note the entry name and target. If access worsens, recreate it in Credential Manager with the same name and target so the previous state is restored.
 
-If the prompt still rejects the account after these checks,
+If the prompt still rejects the account after these checks, [ask for help](/#consult) with the exact error text and the net use output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the net use output.

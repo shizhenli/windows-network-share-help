@@ -29,8 +29,6 @@ From the PC opening the share, open Command Prompt and run net use \\SHAREPC\Sha
 
 ## Rollback note
 
-If clearing the credential does not help, re-add it in Credential Manager with the same host name and user name so the original state is restored before further diagnosis. If the rejection persists after these checks,
+If clearing the credential does not help, re-add it in Credential Manager with the same host name and user name so the original state is restored before further diagnosis. If the rejection persists after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ After correcting the path or share, open the UNC path again from the other PC. T
 
 ## Rollback note
 
-If you changed the share name or permissions and access worsens, restore the previous share settings from the folder's Sharing tab and re-test the original UNC path before making further changes. For guided diagnosis,
+If you changed the share name or permissions and access worsens, restore the previous share settings from the folder's Sharing tab and re-test the original UNC path before making further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

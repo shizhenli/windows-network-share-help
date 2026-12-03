@@ -30,8 +30,6 @@ From the other PC, run `net view \\<host-ip>` in Command Prompt. A list of share
 ## Rollback note
 If changes make things worse, revert the firewall rule and network profile to their previous state. Record original settings before editing.
 
-If the share remains invisible after these checks,
+If the share remains invisible after these checks, [ask for help](/#consult) for a guided diagnosis of your **windows network share not showing** issue.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) for a guided diagnosis of your **windows network share not showing** issue.

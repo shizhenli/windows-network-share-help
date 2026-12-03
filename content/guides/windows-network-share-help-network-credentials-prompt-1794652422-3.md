@@ -35,8 +35,6 @@ From the client PC, run `net use \\192.168.1.20\Share /delete`, then reconnect t
 
 If a change makes access worse, re-add the removed credential in Credential Manager or restore the previous share permission entry. Keep a note of the original values before editing.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

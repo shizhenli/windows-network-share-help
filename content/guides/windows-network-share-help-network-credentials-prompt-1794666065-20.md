@@ -35,8 +35,6 @@ If clearing credentials makes other mapped drives fail, re-add them from Credent
 
 Reopen the share from File Explorer. If the folder opens without a prompt, the fix holds. If the prompt returns, note the exact error and check the share permissions against NTFS permissions on the host.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with the exact error text.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text.

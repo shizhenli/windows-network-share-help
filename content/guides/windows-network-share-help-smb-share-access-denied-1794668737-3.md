@@ -35,8 +35,6 @@ From the client, run `net use \\SERVER\Share /user:SERVER\Username *` in Command
 
 If you changed permissions, record the original entries before editing. To recover, restore the previous share and NTFS entries exactly, then reconnect.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

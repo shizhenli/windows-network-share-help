@@ -27,8 +27,6 @@ In Command Prompt, run `net use \\HOSTNAME\Share /user:DOMAIN\Username *`. Enter
 ## Verification
 After a successful `net use`, open the share in File Explorer. If it opens without a prompt, the fix held. If the prompt returns, repeat the credential removal and test again.
 
-If the direct test still fails,
+If the direct test still fails, [ask for help](/#consult) with the exact error text.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text.

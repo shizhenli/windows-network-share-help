@@ -31,8 +31,6 @@ After a successful `net use`, open `\\HOSTNAME\ShareName` in File Explorer. The 
 
 ## Rollback note
 
-If you changed share or NTFS permissions during testing, record the original settings first and restore them if the test makes access worse. For a controlled diagnosis of **Windows Share Not Showing or Asking for Credentials: Test SMB Directly**, keep changes minimal and reversible. If the direct test still fails,
+If you changed share or NTFS permissions during testing, record the original settings first and restore them if the test makes access worse. For a controlled diagnosis of **Windows Share Not Showing or Asking for Credentials: Test SMB Directly**, keep changes minimal and reversible. If the direct test still fails, [ask for help](/#consult) with the exact error code.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error code.

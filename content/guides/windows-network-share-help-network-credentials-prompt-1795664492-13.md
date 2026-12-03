@@ -35,8 +35,6 @@ From the client PC, open Command Prompt and run `net use \\SHARING-PC\ShareName 
 
 If a change makes things worse, re-add the removed Credential Manager entry and restore the previous permission entries before continuing.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error text and account format.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and account format.

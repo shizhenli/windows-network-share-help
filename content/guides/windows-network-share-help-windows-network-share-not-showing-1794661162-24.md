@@ -30,8 +30,6 @@ From the other PC, press Win+R and enter `\\HOSTNAME\SHARENAME` using the host's
 ## Rollback note
 If you changed permissions or the network profile and access worsens, revert the last change before continuing. Record the original permission entries so you can restore them.
 
-If the share remains invisible after these checks,
+If the share remains invisible after these checks, [ask for help](/#consult) with the exact UNC error and the output of `net share`.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact UNC error and the output of `net share`.

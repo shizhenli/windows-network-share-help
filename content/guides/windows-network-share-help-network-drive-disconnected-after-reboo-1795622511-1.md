@@ -29,8 +29,6 @@ Reconnect the drive with `net use Z: \\HOST\Share /persistent:yes`, replacing th
 
 ## Rollback note
 
-If the drive still vanishes, run `net use Z: /delete` and remap without the persistent flag, then reconnect manually after each restart while you investigate further. For a guided review of your configuration,
+If the drive still vanishes, run `net use Z: /delete` and remap without the persistent flag, then reconnect manually after each restart while you investigate further. For a guided review of your configuration, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

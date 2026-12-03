@@ -30,8 +30,6 @@ After adjusting permissions, run the `net use` command again. A successful conne
 ## Rollback Note
 If changes make things worse, remove any test mappings with `net use \\SERVERNAME\ShareName /delete` and restore previous permission entries from the folder's Security tab.
 
-If the rejection persists,
+If the rejection persists, [ask for help](/#consult) with your exact error code and `net use` output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with your exact error code and `net use` output.

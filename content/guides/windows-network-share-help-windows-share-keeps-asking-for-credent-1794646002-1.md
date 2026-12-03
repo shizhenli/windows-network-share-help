@@ -27,8 +27,6 @@ On the client, open Credential Manager, select Windows Credentials, and remove a
 ## Verification test
 From the client, run `net use \\HOST\Share /user:HOST\alex *` in Command Prompt and enter the password at the prompt. A message that the command completed successfully confirms the account and permissions are correct. If it still fails, the problem is on the host account or permission side, not the client prompt.
 
-If the rejection continues after these checks,
+If the rejection continues after these checks, [ask for help](/#consult) with the exact error text and the `whoami` output so the next step is targeted. A **windows share keeps asking for credentials** loop is usually resolved by fixing the logon name, permissions, or stored credential, in that order.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the `whoami` output so the next step is targeted. A **windows share keeps asking for credentials** loop is usually resolved by fixing the logon name, permissions, or stored credential, in that order.

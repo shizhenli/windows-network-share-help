@@ -31,8 +31,6 @@ From the other PC, run ping PC-NAME, then net view \\\\PC-NAME. If ping succeeds
 
 ## Rollback note
 
-If a change makes things worse, reverse the last permission or firewall edit before trying the next check. For a guided diagnosis,
+If a change makes things worse, reverse the last permission or firewall edit before trying the next check. For a guided diagnosis, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -30,8 +30,6 @@ Open Run on the second PC and enter `\\HostName\ShareName`. Successful access co
 ## Rollback note
 If you changed sharing or permission settings during diagnosis, record the original values first. To revert, reopen the folder's Sharing tab and restore the previous share name and permissions, or run `net share ShareName /delete` to remove a test share you created.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

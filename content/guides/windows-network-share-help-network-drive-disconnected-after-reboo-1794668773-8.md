@@ -35,8 +35,6 @@ Restart your PC. After logging in, open File Explorer and check that the drive l
 
 If the new mapping causes errors, delete it with `net use Z: /delete` and recreate the original mapping using the same command without `/persistent:yes`. This restores the previous behavior so you can try another approach.
 
-If the **network drive disconnected after reboot** persists after these steps, the cause may be a policy or credential conflict. For a controlled diagnosis,
+If the **network drive disconnected after reboot** persists after these steps, the cause may be a policy or credential conflict. For a controlled diagnosis, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

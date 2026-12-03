@@ -30,8 +30,6 @@ Reboot once more and run `net use` before opening File Explorer. A persistent ma
 ## Rollback note
 If the persistent mapping causes errors, remove it with `net use Z: /delete` and recreate it without the persistent switch. This restores the previous behavior without leaving a broken entry.
 
-If the mapped drive still shows as **network drive disconnected after reboot**,
+If the mapped drive still shows as **network drive disconnected after reboot**, [ask for help](/#consult) with the exact `net use` output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact `net use` output.

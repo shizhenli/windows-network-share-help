@@ -31,8 +31,6 @@ Restart both PCs, wait two minutes after the remote PC finishes booting, then si
 
 If remapping causes errors, run `net use Z: /delete` to remove the broken entry, then recreate it manually. Keep a note of the original share path so you can restore it.
 
-If the drive still vanishes,
+If the drive still vanishes, [ask for help](/#consult) with your `net use` output and the remote PC name.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with your `net use` output and the remote PC name.

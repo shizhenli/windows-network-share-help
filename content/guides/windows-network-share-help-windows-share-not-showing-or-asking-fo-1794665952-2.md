@@ -23,10 +23,8 @@ If the IP test connects but the name test fails, the share is fine and the name 
 
 Verification: from the second PC, run `net use \\IPADDRESS\SHARENAME /user:COMPUTERNAME\USERNAME` with valid credentials. Success confirms SMB and authentication work; then retry the UNC path in Explorer. If Explorer still hides the share, the remaining fault is discovery, not access.
 
-Rollback: if you changed firewall rules or sharing settings during testing, restore them to their previous state before finishing. If the direct test fails and you need guided help,
+Rollback: if you changed firewall rules or sharing settings during testing, restore them to their previous state before finishing. If the direct test fails and you need guided help, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).
 
 Repeat the same check after a restart and confirm the result twice.

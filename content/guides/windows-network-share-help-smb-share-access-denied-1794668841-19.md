@@ -35,8 +35,6 @@ From the client PC, open Command Prompt and run net use \\SERVER\Share /user:SER
 
 If you changed the LAN Manager level or blank-password policy, record the original setting before editing. Revert it if the change does not resolve the rejection, so other network services are not affected.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ Run `net use Z: /delete`, recreate the mapping with `/persistent:yes`, reboot, a
 
 ## Rollback note
 
-If the new mapping fails, delete it and restore your previous mapping command. Keep a note of the original share path so you can revert without losing access. For guided diagnosis,
+If the new mapping fails, delete it and restore your previous mapping command. Keep a note of the original share path so you can revert without losing access. For guided diagnosis, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -33,8 +33,6 @@ From the other PC, run `net view \\\\<hostname>` in Command Prompt. A list of sh
 ## Rollback Note
 If a change breaks access, reverse only the last setting you altered, then retest. Do not disable the firewall entirely; re-enable sharing rules instead.
 
-If the **windows network share not showing** issue persists after these checks,
+If the **windows network share not showing** issue persists after these checks, [ask for help](/#consult) with your exact error text.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with your exact error text.

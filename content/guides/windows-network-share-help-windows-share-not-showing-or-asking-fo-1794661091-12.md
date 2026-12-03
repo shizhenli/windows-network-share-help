@@ -27,8 +27,6 @@ If `net use` succeeds, open the share in File Explorer using the same hostname a
 ## Rollback note
 Before changing share or NTFS permissions, record the current entries. If a change makes things worse, restore the previous entries exactly. To clear a bad cached connection on the client, run `net use \\HOSTNAME\ShareName /delete` and retry.
 
-If the direct test still rejects the correct account,
+If the direct test still rejects the correct account, [ask for help](/#consult) with the exact error number.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error number.

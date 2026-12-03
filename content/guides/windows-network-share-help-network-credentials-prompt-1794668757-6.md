@@ -35,8 +35,6 @@ Open Command Prompt and run: net use \\RemotePC\Share /user:RemotePC\Username. E
 
 If clearing credentials causes other mapped drives to stop connecting, re-add them through File Explorer > Map network drive and tick Reconnect at sign-in. Keep a note of removed entries so you can restore any that were still needed.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error text and the net use output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error text and the net use output.

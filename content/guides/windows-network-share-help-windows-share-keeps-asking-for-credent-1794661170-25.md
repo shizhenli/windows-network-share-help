@@ -30,8 +30,6 @@ On the host PC, open Local Security Policy and confirm that LAN Manager authenti
 ## Recovery note
 If changes make things worse, re-enable the previous security policy and restart the remote PC. Keep a note of any credential you deleted so you can restore it if needed.
 
-If the rejection persists after these checks,
+If the rejection persists after these checks, [ask for help](/#consult) with the exact error code from the net use test.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error code from the net use test.

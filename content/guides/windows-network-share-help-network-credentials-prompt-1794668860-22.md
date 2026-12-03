@@ -33,8 +33,6 @@ From the client PC, open Command Prompt and run `net use \\PCNAME\Share /user:PC
 
 ## Rollback note
 
-If you removed stored credentials, you can recreate them in Credential Manager with the same target name and account. If a change made things worse, restore the previous permission entries before continuing. For a guided review,
+If you removed stored credentials, you can recreate them in Credential Manager with the same target name and account. If a change made things worse, restore the previous permission entries before continuing. For a guided review, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

@@ -30,8 +30,6 @@ On the other PC, press Win+R and type `\\HOST-PC\ShareName` (replace with actual
 ## Rollback note
 If changes to sharing settings or firewall rules cause other network problems, revert them by re-opening Advanced sharing settings and restoring the previous toggles. Document what you changed so you can undo it.
 
-If the share remains invisible after these checks, the cause may be deeper—such as SMB version mismatch or service failure—and you may need **windows shared folder not accessible** diagnostics. For a guided review,
+If the share remains invisible after these checks, the cause may be deeper—such as SMB version mismatch or service failure—and you may need **windows shared folder not accessible** diagnostics. For a guided review, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

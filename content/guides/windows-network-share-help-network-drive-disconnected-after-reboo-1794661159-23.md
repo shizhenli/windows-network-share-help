@@ -29,8 +29,6 @@ Restart the PC and run `net use` again before opening File Explorer. If the driv
 
 ## Recovery note
 
-If a change makes things worse, disconnect the drive with `net use Z: /delete` and remap it manually; this returns you to the previous working state. For a controlled diagnosis of why the **network drive disconnected after reboot**,
+If a change makes things worse, disconnect the drive with `net use Z: /delete` and remap it manually; this returns you to the previous working state. For a controlled diagnosis of why the **network drive disconnected after reboot**, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

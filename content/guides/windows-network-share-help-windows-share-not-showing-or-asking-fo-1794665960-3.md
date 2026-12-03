@@ -31,8 +31,6 @@ From the same client, run `net use \\SERVER\ShareName /user:SERVER\Username` aga
 
 If you changed share permissions during testing, restore the previous permission entries before finishing. Removing a test account or permission change can lock out other users.
 
-If the direct SMB test still rejects the correct account,
+If the direct SMB test still rejects the correct account, [ask for help](/#consult) with the exact error number and the command you ran.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with the exact error number and the command you ran.

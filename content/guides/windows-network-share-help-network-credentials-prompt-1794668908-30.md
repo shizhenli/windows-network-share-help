@@ -31,8 +31,6 @@ From your PC, run `net use \\REMOTEPC\ShareName /user:REMOTEPC\username` in Comm
 
 If clearing credentials makes other shares unreachable, reconnect them and re-enter the password once. Do not delete credentials for unrelated servers, and record the target names before removing anything.
 
-If the direct test still rejects the account,
+If the direct test still rejects the account, [ask for help](/#consult) so the hosting PC's share and security settings can be checked.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) so the hosting PC's share and security settings can be checked.

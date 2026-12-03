@@ -27,8 +27,6 @@ Restart your computer. After signing in, open File Explorer and confirm the mapp
 
 ## Rollback Note
 
-If the drive still disappears, run `net use Z: /delete` to remove the mapping, then recreate it using the full path with the remote PC's IP address instead of its name, for example `\\192.168.1.10\ShareName`. This avoids name resolution issues. If the problem persists,
+If the drive still disappears, run `net use Z: /delete` to remove the mapping, then recreate it using the full path with the remote PC's IP address instead of its name, for example `\\192.168.1.10\ShareName`. This avoids name resolution issues. If the problem persists, [ask for help](/#consult) for a guided diagnosis.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) for a guided diagnosis.

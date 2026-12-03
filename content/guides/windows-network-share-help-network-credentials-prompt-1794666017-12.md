@@ -33,8 +33,6 @@ From the connecting PC, run net use \\COMPUTERNAME\ShareName /user:COMPUTERNAME\
 
 ## Rollback note
 
-If a permission change makes things worse, remove the added account from share and NTFS permissions to return to the previous state before trying another path. If the rejection persists after these checks,
+If a permission change makes things worse, remove the added account from share and NTFS permissions to return to the previous state before trying another path. If the rejection persists after these checks, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).

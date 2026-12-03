@@ -30,8 +30,6 @@ Ping the host by name. If it fails but the IP works, name resolution is the prob
 ## Rollback note
 If you changed firewall or sharing settings and access worsens, revert the last change before continuing. Keep a note of original settings.
 
-If the **windows network share not showing** persists after these checks,
+If the **windows network share not showing** persists after these checks, [ask for help](/#consult) with your exact error code and `net share` output.
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult) with your exact error code and `net share` output.

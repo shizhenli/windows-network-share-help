@@ -33,8 +33,6 @@ From the second PC, run `net view \\HostPCName` in Command Prompt. A successful 
 
 ## Rollback note
 
-If you recreated the share and access still fails, remove the new share with `net share ShareName /delete` and restore the original share settings from your notes before continuing diagnosis. For a guided review,
+If you recreated the share and access still fails, remove the new share with `net share ShareName /delete` and restore the original share settings from your notes before continuing diagnosis. For a guided review, [ask for help](/#consult).
 
 ![Windows File Explorer showing a network share and credential prompt](/images/service-detail-960.webp "Windows SMB share and credential verification")
-
-[Ask for help](/#consult).
