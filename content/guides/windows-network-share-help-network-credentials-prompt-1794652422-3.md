@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt Rejects the Correct Account: Isolate the Stored Credential"
 description: "The network credentials prompt keeps rejecting the correct account on a Windows LAN share. Check stored credentials, credential manager entries, and SMB signing to isolate the cause."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix Stored Credential"
+seo_title: "Network Credentials Prompt Rejects the Correct Account: Isolate the Stored Credential"
 seo_description: "The network credentials prompt keeps rejecting the correct account on a Windows LAN share. Check stored credentials, credential manager entries, and SMB signing to isolate the cause."
 keywords:
   - "network credentials prompt"

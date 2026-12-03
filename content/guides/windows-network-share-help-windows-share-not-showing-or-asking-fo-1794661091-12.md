@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Credentials: Test SMB Directly Before Changing Permissions"
 description: "When Windows rejects the correct account for a LAN share, test SMB directly to separate credential, permission, and service issues before changing anything."
-seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly"
+seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly Before Changing Permissions"
 seo_description: "When Windows rejects the correct account for a LAN share, test SMB directly to separate credential, permission, and service issues before changing anything."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

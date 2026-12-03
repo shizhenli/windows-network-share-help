@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Credentials: Stop the Rejected Password Loop"
 description: "Correct account rejected when opening a Windows LAN share? Follow these practical checks to isolate stored credentials, SMB signing, and account mismatches, then verify access."
-seo_title: "Fix: Windows Share Keeps Asking for Credentials (Rejected Password)"
+seo_title: "Windows Share Rejects Correct Credentials: Stop the Rejected Password Loop"
 seo_description: "Correct account rejected when opening a Windows LAN share? Follow these practical checks to isolate stored credentials, SMB signing, and account mismatches, then verify access."
 keywords:
   - "windows share keeps asking for credentials"

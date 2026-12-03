@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt Rejects the Correct Account: Clear Stale Credentials"
 description: "Fix a Windows network credentials prompt that rejects the correct account by clearing stale credentials, checking the logon type, and verifying with a direct SMB test."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix Stale Credentials"
+seo_title: "Network Credentials Prompt Rejects the Correct Account: Clear Stale Credentials"
 seo_description: "Fix a Windows network credentials prompt that rejects the correct account by clearing stale credentials, checking the logon type, and verifying with a direct SMB test."
 keywords:
   - "network credentials prompt"

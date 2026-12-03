@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt Rejects the Correct Account: A Step-by-Step Fix"
 description: "The correct account is rejected at the network credentials prompt when opening a shared folder. Follow these practical checks to isolate the cause and restore access."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix It"
+seo_title: "Network Credentials Prompt Rejects the Correct Account: A Step-by-Step Fix"
 seo_description: "The correct account is rejected at the network credentials prompt when opening a shared folder. Follow these practical checks to isolate the cause and restore access."
 keywords:
   - "network credentials prompt"

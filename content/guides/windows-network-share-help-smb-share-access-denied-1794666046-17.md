@@ -1,7 +1,7 @@
 ---
 title: "SMB Share Access Denied: Why the Correct Account Is Rejected Before Diagnosis"
 description: "Credentials rejected when opening a Windows SMB share? Isolate the cause with a direct test, check stored credentials and share permissions, then verify access."
-seo_title: "SMB Share Access Denied: Fix Rejected Credentials on Windows LAN"
+seo_title: "SMB Share Access Denied: Why the Correct Account Is Rejected Before Diagnosis"
 seo_description: "Credentials rejected when opening a Windows SMB share? Isolate the cause with a direct test, check stored credentials and share permissions, then verify access."
 keywords:
   - "smb share access denied"

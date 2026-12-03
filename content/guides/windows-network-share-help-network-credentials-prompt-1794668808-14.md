@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt Rejects the Correct Account: Clear Stale Credentials and Verify Access"
 description: "Fix the network credentials prompt rejecting the correct account on a Windows LAN share by clearing stale credentials, checking account lockout, and verifying with a direct SMB test."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix Stale Credentials"
+seo_title: "Network Credentials Prompt Rejects the Correct Account: Clear Stale Credentials and Verify Access"
 seo_description: "Fix the network credentials prompt rejecting the correct account on a Windows LAN share by clearing stale credentials, checking account lockout, and verifying with a direct SMB test."
 keywords:
   - "network credentials prompt"

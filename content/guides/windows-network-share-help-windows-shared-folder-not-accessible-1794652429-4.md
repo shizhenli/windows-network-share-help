@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible to Another PC: Diagnose the Missing Share"
 description: "Shared folder invisible to another PC? Diagnose SMB discovery, firewall, and share permissions step by step to restore access on your LAN."
-seo_title: "Windows Shared Folder Not Accessible: Fix Invisible Share on LAN"
+seo_title: "Shared Folder Invisible to Another PC: Diagnose the Missing Share"
 seo_description: "Shared folder invisible to another PC? Diagnose SMB discovery, firewall, and share permissions step by step to restore access on your LAN."
 keywords:
   - "windows shared folder not accessible"

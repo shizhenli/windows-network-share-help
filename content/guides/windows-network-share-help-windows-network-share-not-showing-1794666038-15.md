@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible to Another PC: Fix the Windows Network Share Not Showing"
 description: "Troubleshoot a Windows shared folder that is invisible to another LAN PC. Follow these steps to diagnose and restore visibility, with a verification test and rollback note."
-seo_title: "Windows Network Share Not Showing: Fix Invisible Shared Folder"
+seo_title: "Shared Folder Invisible to Another PC: Fix the Windows Network Share Not Showing"
 seo_description: "Troubleshoot a Windows shared folder that is invisible to another LAN PC. Follow these steps to diagnose and restore visibility, with a verification test and rollback note."
 keywords:
   - "windows network share not showing"

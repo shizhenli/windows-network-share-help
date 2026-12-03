@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible to Another PC: Confirm the Share Is Actually Published"
 description: "When the other PC cannot see your shared folder in Explorer or by UNC path, verify the share is published and reachable before changing anything else."
-seo_title: "Windows Network Share Not Showing: Verify the Share Is Published"
+seo_title: "Shared Folder Invisible to Another PC: Confirm the Share Is Actually Published"
 seo_description: "When the other PC cannot see your shared folder in Explorer or by UNC path, verify the share is published and reachable before changing anything else."
 keywords:
   - "windows network share not showing"

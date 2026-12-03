@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt Rejects the Correct Account: Check the Stored Credential First"
 description: "The network credentials prompt rejects the correct account when opening a LAN share. Check the stored Windows credential, test SMB directly, and recover safely."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix Stored Credential"
+seo_title: "Network Credentials Prompt Rejects the Correct Account: Check the Stored Credential First"
 seo_description: "The network credentials prompt rejects the correct account when opening a LAN share. Check the stored Windows credential, test SMB directly, and recover safely."
 keywords:
   - "network credentials prompt"

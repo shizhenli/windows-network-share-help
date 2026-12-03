@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Keeps Asking for Credentials: When the Correct Account Is Rejected"
 description: "When Windows share keeps asking for credentials and rejects the correct account, use these targeted checks to isolate the cause and restore access."
-seo_title: "Windows Share Keeps Asking for Credentials: Fix Rejected Account"
+seo_title: "Windows Share Keeps Asking for Credentials: When the Correct Account Is Rejected"
 seo_description: "When Windows share keeps asking for credentials and rejects the correct account, use these targeted checks to isolate the cause and restore access."
 keywords:
   - "windows share keeps asking for credentials"

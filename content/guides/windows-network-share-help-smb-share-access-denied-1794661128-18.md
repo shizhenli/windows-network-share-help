@@ -1,7 +1,7 @@
 ---
 title: "SMB Share Access Denied: Fix Credential Rejection Before Diagnosis"
 description: "Stuck at credential rejection when opening a Windows SMB share? Follow these targeted checks to isolate cached credentials, SMB signing, and share permissions, then verify access."
-seo_title: "SMB Share Access Denied: Fix Rejected Credentials on Windows LAN"
+seo_title: "SMB Share Access Denied: Fix Credential Rejection Before Diagnosis"
 seo_description: "Stuck at credential rejection when opening a Windows SMB share? Follow these targeted checks to isolate cached credentials, SMB signing, and share permissions, then verify access."
 keywords:
   - "smb share access denied"

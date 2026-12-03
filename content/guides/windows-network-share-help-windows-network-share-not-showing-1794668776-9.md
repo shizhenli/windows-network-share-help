@@ -1,7 +1,7 @@
 ---
 title: "Windows Network Share Not Showing: When the Other PC Can't See the Folder"
 description: "The other PC cannot see your shared folder in Explorer or by UNC path. Follow these checks to restore visibility without guessing."
-seo_title: "Windows Network Share Not Showing: Fix Invisible Shared Folder"
+seo_title: "Windows Network Share Not Showing: When the Other PC Can't See the Folder"
 seo_description: "The other PC cannot see your shared folder in Explorer or by UNC path. Follow these checks to restore visibility without guessing."
 keywords:
   - "windows network share not showing"

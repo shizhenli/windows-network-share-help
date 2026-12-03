@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt: Fix the Rejected Account Before Diagnosing Further"
 description: "Fix the network credentials prompt rejecting the correct account on a Windows LAN share. Practical checks, exact result interpretation, and a verification test."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix It"
+seo_title: "Network Credentials Prompt: Fix the Rejected Account Before Diagnosing Further"
 seo_description: "Fix the network credentials prompt rejecting the correct account on a Windows LAN share. Practical checks, exact result interpretation, and a verification test."
 keywords:
   - "network credentials prompt"

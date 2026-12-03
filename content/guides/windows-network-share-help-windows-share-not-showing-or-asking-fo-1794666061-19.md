@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Credentials: Test SMB Directly Before Resetting"
 description: "Fix a Windows share that rejects the correct account by testing SMB directly, checking credential conflicts, and verifying with a clean session."
-seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly"
+seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly Before Resetting"
 seo_description: "Fix a Windows share that rejects the correct account by testing SMB directly, checking credential conflicts, and verifying with a clean session."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible to Another PC: Check the Share and Network Path"
 description: "A shared folder is invisible to another PC on the LAN. Follow these checks to confirm the share exists, the network path is correct, and access is restored."
-seo_title: "Windows Shared Folder Not Accessible: Fix Invisible Share on LAN"
+seo_title: "Shared Folder Invisible to Another PC: Check the Share and Network Path"
 seo_description: "A shared folder is invisible to another PC on the LAN. Follow these checks to confirm the share exists, the network path is correct, and access is restored."
 keywords:
   - "windows shared folder not accessible"

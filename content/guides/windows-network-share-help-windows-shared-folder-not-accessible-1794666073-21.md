@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible on LAN: Check These Before Rebuilding the Share"
 description: "The shared folder is invisible to the other PC. Run these targeted checks on discovery, firewall, and share permissions before rebuilding the share."
-seo_title: "Windows Shared Folder Not Accessible: Fix Invisible Share on LAN"
+seo_title: "Shared Folder Invisible on LAN: Check These Before Rebuilding the Share"
 seo_description: "The shared folder is invisible to the other PC. Run these targeted checks on discovery, firewall, and share permissions before rebuilding the share."
 keywords:
   - "windows shared folder not accessible"

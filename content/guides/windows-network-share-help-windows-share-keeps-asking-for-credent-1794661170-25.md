@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Password: Fix the Credential Loop"
 description: "Troubleshoot a Windows share that rejects the correct account. Check stored credentials, SMB security settings, and test access with net use to restore the expected outcome."
-seo_title: "Windows Share Keeps Asking for Credentials: Fix Rejected Password"
+seo_title: "Windows Share Rejects Correct Password: Fix the Credential Loop"
 seo_description: "Troubleshoot a Windows share that rejects the correct account. Check stored credentials, SMB security settings, and test access with net use to restore the expected outcome."
 keywords:
   - "windows share keeps asking for credentials"

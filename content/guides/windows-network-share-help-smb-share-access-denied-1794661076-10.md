@@ -1,7 +1,7 @@
 ---
 title: "SMB Share Access Denied: Fix Rejected Credentials from a Windows LAN PC"
 description: "Correct account rejected when opening a Windows SMB share? Follow these focused checks to interpret the rejection, run a direct test, and recover safely."
-seo_title: "SMB Share Access Denied: Fix Rejected Credentials on Windows LAN"
+seo_title: "SMB Share Access Denied: Fix Rejected Credentials from a Windows LAN PC"
 seo_description: "Correct account rejected when opening a Windows SMB share? Follow these focused checks to interpret the rejection, run a direct test, and recover safely."
 keywords:
   - "smb share access denied"

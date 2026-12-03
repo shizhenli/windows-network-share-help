@@ -1,7 +1,7 @@
 ---
 title: "Correct Password Rejected on a Windows Share: Isolate the Credential Cache Before Changing Permissions"
 description: "The correct account is rejected when opening a Windows LAN share. Run these targeted checks to isolate stored credentials, SMB signing, and account policy before changing permissions."
-seo_title: "Windows Share Keeps Asking for Credentials: Fix Rejected Password"
+seo_title: "Correct Password Rejected on a Windows Share: Isolate the Credential Cache Before Changing Permissions"
 seo_description: "The correct account is rejected when opening a Windows LAN share. Run these targeted checks to isolate stored credentials, SMB signing, and account policy before changing permissions."
 keywords:
   - "windows share keeps asking for credentials"

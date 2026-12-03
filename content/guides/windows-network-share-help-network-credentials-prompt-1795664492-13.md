@@ -1,7 +1,7 @@
 ---
 title: "Network Credentials Prompt: Fix the Rejected Correct Account on a LAN Share"
 description: "Stuck at the network credentials prompt with the correct account rejected? Follow these focused checks to diagnose the share login failure and restore access."
-seo_title: "Network Credentials Prompt Rejects Correct Account: Fix LAN Share Login"
+seo_title: "Network Credentials Prompt: Fix the Rejected Correct Account on a LAN Share"
 seo_description: "Stuck at the network credentials prompt with the correct account rejected? Follow these focused checks to diagnose the share login failure and restore access."
 keywords:
   - "network credentials prompt"

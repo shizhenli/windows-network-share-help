@@ -1,7 +1,7 @@
 ---
 title: "Windows Shared Folder Not Accessible: When the Other PC Can't See the Share"
 description: "The other PC cannot see your Windows shared folder in Explorer or by UNC path. Follow these checks to diagnose and restore visibility."
-seo_title: "Windows Shared Folder Not Accessible: Fix Invisible Share"
+seo_title: "Windows Shared Folder Not Accessible: When the Other PC Can't See the Share"
 seo_description: "The other PC cannot see your Windows shared folder in Explorer or by UNC path. Follow these checks to diagnose and restore visibility."
 keywords:
   - "windows shared folder not accessible"

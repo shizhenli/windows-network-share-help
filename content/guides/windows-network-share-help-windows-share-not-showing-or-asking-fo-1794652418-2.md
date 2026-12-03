@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Credentials: Test SMB Directly to Isolate the Cause"
 description: "Correct account rejected when opening a Windows share? Test SMB directly to isolate credential, policy, or name-resolution faults before changing anything."
-seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly"
+seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly to Isolate the Cause"
 seo_description: "Correct account rejected when opening a Windows share? Test SMB directly to isolate credential, policy, or name-resolution faults before changing anything."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

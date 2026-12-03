@@ -1,7 +1,7 @@
 ---
 title: "Correct Password Rejected on a LAN Share: Test SMB Directly Before Changing Anything"
 description: "When Windows rejects the correct account for a LAN shared folder, test SMB directly to see whether the failure is authentication or the client session, then recover cleanly."
-seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly"
+seo_title: "Correct Password Rejected on a LAN Share: Test SMB Directly Before Changing Anything"
 seo_description: "When Windows rejects the correct account for a LAN shared folder, test SMB directly to see whether the failure is authentication or the client session, then recover cleanly."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

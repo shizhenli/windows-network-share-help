@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Not Visible on Another PC: Check These Three Things First"
 description: "A practical troubleshooting guide to fix a Windows shared folder that is invisible to another PC on the same LAN. Step-by-step checks for network discovery, sharing permissions, and UNC path verification."
-seo_title: "Windows Network Share Not Showing: Fix Invisible Shared Folder"
+seo_title: "Shared Folder Not Visible on Another PC: Check These Three Things First"
 seo_description: "A practical troubleshooting guide to fix a Windows shared folder that is invisible to another PC on the same LAN. Step-by-step checks for network discovery, sharing permissions, and UNC path verification."
 keywords:
   - "windows network share not showing"

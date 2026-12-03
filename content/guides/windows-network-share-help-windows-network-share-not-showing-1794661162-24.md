@@ -1,7 +1,7 @@
 ---
 title: "Shared Folder Invisible to Another PC: Is the Share Actually Published?"
 description: "Fix a shared folder that is invisible to another LAN PC by checking share publication, permissions, and network discovery, then verify with a UNC test."
-seo_title: "Windows Network Share Not Showing: Verify the Share Is Published"
+seo_title: "Shared Folder Invisible to Another PC: Is the Share Actually Published?"
 seo_description: "Fix a shared folder that is invisible to another LAN PC by checking share publication, permissions, and network discovery, then verify with a UNC test."
 keywords:
   - "windows network share not showing"

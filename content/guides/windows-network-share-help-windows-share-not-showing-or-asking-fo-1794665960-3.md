@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Rejects Correct Credentials: Test SMB Directly to Confirm the Rejection"
 description: "When a Windows share rejects the correct account, test SMB directly to confirm the rejection and isolate the cause. Step-by-step checks and verification."
-seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly"
+seo_title: "Windows Share Rejects Correct Credentials: Test SMB Directly to Confirm the Rejection"
 seo_description: "When a Windows share rejects the correct account, test SMB directly to confirm the rejection and isolate the cause. Step-by-step checks and verification."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

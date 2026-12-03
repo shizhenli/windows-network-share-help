@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly When the Right Account Is Rejected"
 description: "Fix a Windows share that rejects the correct account by testing SMB directly. Step-by-step checks to isolate credential rejection and restore access."
-seo_title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"
+seo_title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly When the Right Account Is Rejected"
 seo_description: "Fix a Windows share that rejects the correct account by testing SMB directly. Step-by-step checks to isolate credential rejection and restore access."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

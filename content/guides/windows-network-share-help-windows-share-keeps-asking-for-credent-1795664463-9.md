@@ -1,7 +1,7 @@
 ---
 title: "Credentials Rejected on a Windows Share: Check the Account Before You Retry"
 description: "When Windows rejects the correct account on a shared folder, stop retrying and verify the account name, stored credential, and share permissions in order."
-seo_title: "Windows Share Keeps Asking for Credentials: Fix Rejected Account"
+seo_title: "Credentials Rejected on a Windows Share: Check the Account Before You Retry"
 seo_description: "When Windows rejects the correct account on a shared folder, stop retrying and verify the account name, stored credential, and share permissions in order."
 keywords:
   - "windows share keeps asking for credentials"

@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Keeps Asking for Credentials: Fix the Rejected Password Loop"
 description: "Correct account rejected when opening a Windows share? Diagnose the credentials loop with clear checks, a verification test, and a safe rollback."
-seo_title: "Fix: Windows Share Keeps Asking for Credentials (Rejected Password)"
+seo_title: "Windows Share Keeps Asking for Credentials: Fix the Rejected Password Loop"
 seo_description: "Correct account rejected when opening a Windows share? Diagnose the credentials loop with clear checks, a verification test, and a safe rollback."
 keywords:
   - "windows share keeps asking for credentials"

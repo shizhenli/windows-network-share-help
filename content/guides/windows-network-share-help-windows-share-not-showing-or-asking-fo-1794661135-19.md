@@ -1,7 +1,7 @@
 ---
 title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly to Confirm the Share Is Reachable"
 description: "When a shared folder is invisible to another PC, test SMB directly to confirm whether the share is reachable before changing permissions or credentials."
-seo_title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"
+seo_title: "Windows Share Not Showing or Asking for Credentials: Test SMB Directly to Confirm the Share Is Reachable"
 seo_description: "When a shared folder is invisible to another PC, test SMB directly to confirm whether the share is reachable before changing permissions or credentials."
 keywords:
   - "Windows Share Not Showing or Asking for Credentials: Test SMB Directly"

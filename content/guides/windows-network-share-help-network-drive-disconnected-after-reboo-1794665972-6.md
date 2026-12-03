@@ -1,7 +1,7 @@
 ---
 title: "Network Drive Disconnected After Reboot: Restore the Persistent Mapped Drive"
 description: "A mapped drive disappears after a restart. Follow these controlled checks to confirm whether the mapping is non-persistent, then restore the expected connection."
-seo_title: "Network Drive Disconnected After Reboot: Fix the Persistent Mapping"
+seo_title: "Network Drive Disconnected After Reboot: Restore the Persistent Mapped Drive"
 seo_description: "A mapped drive disappears after a restart. Follow these controlled checks to confirm whether the mapping is non-persistent, then restore the expected connection."
 keywords:
   - "network drive disconnected after reboot"
